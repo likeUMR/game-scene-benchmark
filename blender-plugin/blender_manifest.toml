@@ -1,0 +1,16 @@
+schema_version = "1.0.0"
+id = "scene_walk_review"
+version = "1.0.0"
+name = "场景巡检 · Scene Walk Review"
+tagline = "Walk through rendered scenes and save annotated snapshots"
+maintainer = "Scene Review"
+type = "add-on"
+tags = ["3D View"]
+blender_version_min = "5.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+
+[permissions]
+files = "Save viewport PNG images and notes to the chosen folder"
+
+[build]
+paths_exclude_pattern = ["__pycache__/", "*.pyc"]

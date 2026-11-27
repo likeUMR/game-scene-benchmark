@@ -1,0 +1,7 @@
+边缘未闭合
+
+截图　Ocean Beach _ Promenade_边缘未闭合.png
+工程　scene-03/工程/Ocean Beach.blend
+场景　Ocean Beach | Promenade
+帧号　1
+时间　2026-11-26T14:06:24+08:00
